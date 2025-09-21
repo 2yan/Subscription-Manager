@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Lambda deployment packages
+*.zip
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+.crash/
+*.log
+*.backup
+*.tfplan
+
+# Python environment files
+.env
+.venv/
+venv/
+pip-wheel-metadata/
+
+# Test cache
+.pytest_cache/
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# GitLab CI temp files (just in case)
+*.generated

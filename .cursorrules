@@ -1,0 +1,9 @@
+# IMPORTANT:
+
+# Always read subscroobtion.md before writing any code.
+
+# After adding a major feature or completing a milestone, update subscroobtion.md.
+
+# Document the entire database schema in subscroobtion.md.
+
+# For new migrations, make sure to add them to the same file. 
